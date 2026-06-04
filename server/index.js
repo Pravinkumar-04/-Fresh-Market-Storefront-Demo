@@ -95,7 +95,7 @@ app.use((err, req, res, _next) => {
 
 app.listen(PORT, () => {
   console.log("\n╔══════════════════════════════════════════════════════════╗");
-  console.log("║          🌿  ILAI FOODS API  — RUNNING                  ║");
+  console.log("║          🌿  FRESH MARKET API  — RUNNING               ║");
   console.log("╠══════════════════════════════════════════════════════════╣");
   console.log(`║  API      : http://localhost:${PORT}/api/health              ║`);
   console.log(`║  DB Viewer: http://localhost:${PORT}/db-admin?token=${DB_VIEWER_TOKEN.slice(0,10)}…  ║`);

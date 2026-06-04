@@ -1,8 +1,8 @@
-// ── Ilai Foods API Client ──────────────────────────────────
+// ── Generic storefront API client ─────────────────────────
 const BASE = "/api";
 
 // ── Token storage (separate keys for user vs admin) ───────
-const KEYS = { user: "ilai_user_token", admin: "ilai_admin_token" };
+const KEYS = { user: "store_user_token", admin: "store_admin_token" };
 
 export function saveToken(token, type = "user") { localStorage.setItem(KEYS[type], token); }
 export function clearToken(type = "user") { localStorage.removeItem(KEYS[type]); }

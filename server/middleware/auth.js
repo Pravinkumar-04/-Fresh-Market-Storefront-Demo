@@ -1,7 +1,7 @@
 import jwt from "jsonwebtoken";
 
-const USER_SECRET  = process.env.JWT_SECRET       || "ilai_user_secret_CHANGE_IN_PROD";
-const ADMIN_SECRET = process.env.ADMIN_JWT_SECRET  || "ilai_ADMIN_secret_CHANGE_IN_PROD";
+const USER_SECRET  = process.env.JWT_SECRET       || "store_user_secret_CHANGE_IN_PROD";
+const ADMIN_SECRET = process.env.ADMIN_JWT_SECRET  || "store_admin_secret_CHANGE_IN_PROD";
 
 // ── Sign tokens ───────────────────────────────────────────
 export function signToken(payload) {

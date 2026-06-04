@@ -1,16 +1,39 @@
-# React + Vite
+﻿# Fresh Market Storefront Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A generic storefront demo built with React + Vite for the frontend and Express + SQLite for the backend.
 
-Currently, two official plugins are available:
+This repository includes:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Product catalog with featured items, flash deals, and offers
+- Guest checkout flow and order management
+- User authentication, password reset, and review submission
+- Admin dashboard with management tools and secure access
+- Lightweight Express API with SQLite persistence
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Install dependencies
 
-## Expanding the ESLint configuration
+   ```bash
+   npm install
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Start the backend and frontend
+
+   ```bash
+   npm run server
+   npm run dev
+   ```
+
+3. Open the frontend at `http://localhost:5173`
+
+4. The API runs at `http://localhost:4000`
+
+## Preview
+
+A placeholder screenshot is included at `public/screenshot.svg`. Replace it with your own app preview before publishing.
+
+## Notes
+
+- The repository has been sanitized to remove branded names and placeholders.
+- Update the GitHub title and description at publish time.

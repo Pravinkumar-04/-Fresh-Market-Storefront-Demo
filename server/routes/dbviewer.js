@@ -76,7 +76,7 @@ router.get("/", verifyViewerToken, (req, res) => {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ilai Foods — DB Viewer</title>
+  <title>Fresh Market — DB Viewer</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -153,7 +153,7 @@ router.get("/", verifyViewerToken, (req, res) => {
   <div class="topbar">
     <div class="topbar-brand">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4.03 3-9 3S3 13.66 3 12"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/></svg>
-      Ilai Foods — DB Viewer
+      Fresh Market — DB Viewer
     </div>
     <div class="topbar-meta">
       <span>🔒 Secured access</span>

@@ -6,13 +6,13 @@ import {
 } from "./api.js";
 
 /* ═══════════════════════════════════════════════════════════
-   ILAI FOODS — Full-Stack Edition
+   STORE FRONT — Full-Stack Edition
    ═══════════════════════════════════════════════════════════ */
 
 // ── Google Fonts ──────────────────────────────────────────
-if (!document.getElementById("ilai-fonts")) {
+if (!document.getElementById("store-fonts")) {
   const link = document.createElement("link");
-  link.id = "ilai-fonts"; link.rel = "stylesheet";
+  link.id = "store-fonts"; link.rel = "stylesheet";
   link.href = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&family=Noto+Sans+Tamil:wght@400;500;600&display=swap";
   document.head.appendChild(link);
 }
@@ -205,9 +205,9 @@ label.lbl{font-size:12px;font-weight:600;color:${C.muted};text-transform:upperca
 }
 `;
 
-if (!document.getElementById("ilai-css")) {
+if (!document.getElementById("store-css")) {
   const s = document.createElement("style");
-  s.id = "ilai-css"; s.textContent = CSS;
+  s.id = "store-css"; s.textContent = CSS;
   document.head.appendChild(s);
 }
 
@@ -547,7 +547,7 @@ function ReviewCarousel({ reviews, user, products, orders, onReviewSubmit }) {
               <div style={{ width: 42, height: 42, borderRadius: "50%", background: `linear-gradient(135deg,${C.leaf},${C.leafLight})`, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 700, fontSize: 14, flexShrink: 0 }}>{getInitials(r.user_name)}</div>
               <div>
                 <p style={{ fontWeight: 600, fontSize: 14 }}>{r.user_name}</p>
-                <p style={{ fontSize: 11, color: C.muted }}>{r.product_name || "Ilai Foods Product"}</p>
+                <p style={{ fontSize: 11, color: C.muted }}>{r.product_name || "Store Product"}</p>
               </div>
             </div>
             <Stars n={r.rating} />
@@ -1054,7 +1054,7 @@ function AuthModal({ onClose, onAuth }) {
           <div style={{ width: 60, height: 60, borderRadius: "50%", background: `linear-gradient(135deg,${C.dark},${C.leaf})`, display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 14px" }}>
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" /><path d="M7 10c0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5-5-2.24-5-5z" /><path d="M4.5 20.5C6 17.5 9 15.5 12 15.5s6 2 7.5 5" /></svg>
           </div>
-          <h2 className="serif" style={{ fontSize: 26, fontWeight: 600, marginBottom: 4 }}>Ilai Foods</h2>
+          <h2 className="serif" style={{ fontSize: 26, fontWeight: 600, marginBottom: 4 }}>Fresh Market</h2>
           <p style={{ color: C.muted, fontSize: 14 }}>{mode === "login" ? "Welcome back" : "Create your account"}</p>
         </div>
         {err && <div style={{ background: "#fef2f2", color: "#b91c1c", padding: "10px 14px", borderRadius: 10, fontSize: 13, marginBottom: 16, fontWeight: 500 }}>{err}</div>}
@@ -1181,12 +1181,12 @@ function HomePage({ products, onAdd, onView, flashDeals, offers, companyLogo, na
         <div style={{ position: "relative", zIndex: 1, maxWidth: 700, margin: "0 auto", textAlign: "center" }}>
           {companyLogo
             ? <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 20, justifyContent: "center" }}>
-                <img src={companyLogo} alt="Ilai Foods" style={{ height: 56, width: 56, objectFit: "contain", borderRadius: "50%", border: "2px solid rgba(255,255,255,.2)" }} />
-                <span className="serif" style={{ color: "#fff", fontSize: 28, fontWeight: 700, letterSpacing: ".5px" }}>Illai Foods</span>
+                <img src={companyLogo} alt="Fresh Market" style={{ height: 56, width: 56, objectFit: "contain", borderRadius: "50%", border: "2px solid rgba(255,255,255,.2)" }} />
+                <span className="serif" style={{ color: "#fff", fontSize: 28, fontWeight: 700, letterSpacing: ".5px" }}>Fresh Market</span>
               </div>
             : <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 20, justifyContent: "center" }}>
-                <img src="/logo.jpeg" alt="Ilai Foods" style={{ height: 56, width: 56, objectFit: "contain", borderRadius: "50%", border: "2px solid rgba(255,255,255,.2)" }} />
-                <span className="serif" style={{ color: "#fff", fontSize: 28, fontWeight: 700, letterSpacing: ".5px" }}>Illai Foods</span>
+                <img src="/logo.jpeg" alt="Fresh Market" style={{ height: 56, width: 56, objectFit: "contain", borderRadius: "50%", border: "2px solid rgba(255,255,255,.2)" }} />
+                <span className="serif" style={{ color: "#fff", fontSize: 28, fontWeight: 700, letterSpacing: ".5px" }}>Fresh Market</span>
               </div>
           }
           <p style={{ color: "rgba(255,255,255,.65)", fontSize: 14, fontWeight: 500, textTransform: "uppercase", letterSpacing: 2, marginBottom: 14 }}>Farm-fresh · Harvested Daily</p>
@@ -1300,12 +1300,12 @@ function HomePage({ products, onAdd, onView, flashDeals, offers, companyLogo, na
             <div>
               {companyLogo
                 ? <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16 }}>
-                    <img src={companyLogo} alt="Ilai Foods" style={{ height: 44, width: 44, objectFit: "contain", borderRadius: "50%", filter: "brightness(0) invert(1)" }} />
-                    <span className="serif" style={{ fontSize: 22, fontWeight: 700, color: C.sprout }}>Illai Foods</span>
+                    <img src={companyLogo} alt="Fresh Market" style={{ height: 44, width: 44, objectFit: "contain", borderRadius: "50%", filter: "brightness(0) invert(1)" }} />
+                    <span className="serif" style={{ fontSize: 22, fontWeight: 700, color: C.sprout }}>Fresh Market</span>
                   </div>
                 : <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16 }}>
-                    <img src="/logo.jpeg" alt="Ilai Foods" style={{ height: 44, width: 44, objectFit: "contain", borderRadius: "50%", filter: "brightness(0) invert(1)" }} />
-                    <span className="serif" style={{ fontSize: 22, fontWeight: 700, color: C.sprout }}>Illai Foods</span>
+                    <img src="/logo.jpeg" alt="Fresh Market" style={{ height: 44, width: 44, objectFit: "contain", borderRadius: "50%", filter: "brightness(0) invert(1)" }} />
+                    <span className="serif" style={{ fontSize: 22, fontWeight: 700, color: C.sprout }}>Fresh Market</span>
                   </div>
               }
               <p style={{ color: "rgba(255,255,255,.55)", fontSize: 14, lineHeight: 1.7, marginBottom: 20 }}>
@@ -1354,7 +1354,7 @@ function HomePage({ products, onAdd, onView, flashDeals, offers, companyLogo, na
             </div>
           </div>
           <div style={{ borderTop: "1px solid rgba(255,255,255,.1)", paddingTop: 20, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10 }}>
-            <p style={{ fontSize: 12, color: "rgba(255,255,255,.4)" }}>© 2026 Ilai Foods. Built by Pravin.</p>
+            <p style={{ fontSize: 12, color: "rgba(255,255,255,.4)" }}>© 2026 Fresh Market. Built by the Store Team.</p>
             <p style={{ fontSize: 12, color: "rgba(255,255,255,.4)" }}>Grown and made with care · Delivered with love · Coimbatore, TN</p>
           </div>
         </div>
@@ -1506,7 +1506,7 @@ function AdminDashboard({ products, orders, offers, flashDeals, companyLogo, rat
       {sidebarOpen && <div style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,.5)", zIndex: 199 }} onClick={() => setSidebarOpen(false)} />}
       <div className={`admin-sidebar ${sidebarOpen ? "open" : ""}`}>
         <div style={{ padding: "24px 20px", borderBottom: "1px solid rgba(255,255,255,.08)" }}>
-          <div className="serif" style={{ fontSize: 18, fontWeight: 700, color: C.sprout }}>Ilai Admin</div>
+          <div className="serif" style={{ fontSize: 18, fontWeight: 700, color: C.sprout }}>Store Admin</div>
           <p style={{ fontSize: 11, color: "rgba(255,255,255,.35)", marginTop: 2 }}>Management Dashboard</p>
         </div>
         <nav style={{ flex: 1, padding: "12px 0" }}>
@@ -1533,7 +1533,7 @@ function AdminDashboard({ products, orders, offers, flashDeals, companyLogo, rat
               <h1 style={{ fontFamily: "Playfair Display,serif", fontSize: "clamp(16px,3vw,22px)", fontWeight: 700 }}>
                 {NAV_ITEMS.find(n => n[0] === tab)?.[1]}
               </h1>
-              <p style={{ fontSize: 13, color: C.muted, marginTop: 2 }}>Ilai Foods Management System</p>
+              <p style={{ fontSize: 13, color: C.muted, marginTop: 2 }}>Store Management System</p>
             </div>
           </div>
           <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
@@ -2411,7 +2411,7 @@ export default function App() {
     return (
       <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: C.cream, flexDirection: "column", gap: 16 }}>
         <div className="spinner" style={{ width: 48, height: 48, borderWidth: 4 }} />
-        <p className="serif" style={{ fontSize: 22, color: C.leaf, fontWeight: 700 }}>Ilai Foods</p>
+        <p className="serif" style={{ fontSize: 22, color: C.leaf, fontWeight: 700 }}>Fresh Market</p>
         <p style={{ fontSize: 13, color: C.muted }}>Loading fresh goodness…</p>
       </div>
     );
@@ -2438,8 +2438,8 @@ export default function App() {
       <nav className="nav-sticky" style={{ transition: "box-shadow .3s", boxShadow: navScrolled ? "0 4px 20px rgba(0,0,0,.08)" : "none" }}>
         <div style={{ maxWidth: 1120, margin: "0 auto", padding: "0 clamp(12px,3vw,24px)", height: 66, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
           <button onClick={() => navigate("home")} style={{ display: "flex", alignItems: "center", gap: 8, background: "none", border: "none", cursor: "pointer", padding: 0, flexShrink: 0 }}>
-            <img src={companyLogo || "/logo.jpeg"} alt="Ilai Foods" style={{ height: 38, width: 38, objectFit: "contain", borderRadius: "50%" }} />
-            <span className="serif" style={{ fontSize: 18, fontWeight: 700, color: C.leaf, whiteSpace: "nowrap" }}>Illai Foods</span>
+            <img src={companyLogo || "/logo.jpeg"} alt="Fresh Market" style={{ height: 38, width: 38, objectFit: "contain", borderRadius: "50%" }} />
+            <span className="serif" style={{ fontSize: 18, fontWeight: 700, color: C.leaf, whiteSpace: "nowrap" }}>Fresh Market</span>
           </button>
           {/* Desktop Nav */}
           <div className="desktop-nav" style={{ display: "flex", gap: 2, alignItems: "center" }}>

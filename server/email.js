@@ -32,7 +32,7 @@ if (EMAIL_CONFIGURED) {
 
 // ── Send helper ───────────────────────────────────────────────
 export async function sendMail({ to, subject, html }) {
-  const from = process.env.EMAIL_FROM || "Ilai Foods <noreply@ilaifoods.com>";
+  const from = process.env.EMAIL_FROM || "Fresh Market <noreply@freshmarket.com>";
   if (!EMAIL_CONFIGURED || !transporter) {
     // Dev-mode: log to console so developer can test without SMTP
     console.log("\n╔══════════════════════════════════════════════════════╗");
@@ -63,18 +63,18 @@ export function resetPasswordEmail({ name, resetUrl, role = "user" }) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Reset your password — Ilai Foods</title>
+  <title>Reset your password — Fresh Market</title>
 </head>
 <body style="margin:0;padding:0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;background:#f4f6f8">
   <div style="max-width:520px;margin:40px auto;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.08)">
     <div style="background:${accentColor};padding:32px 36px;text-align:center">
-      <p style="color:rgba(255,255,255,.7);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin:0 0 8px">Ilai Foods ${roleLabel}</p>
+      <p style="color:rgba(255,255,255,.7);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin:0 0 8px">Fresh Market ${roleLabel}</p>
       <h1 style="color:#fff;font-size:24px;font-weight:700;margin:0">Password Reset Request</h1>
     </div>
     <div style="padding:36px">
       <p style="color:#374151;font-size:15px;line-height:1.7;margin:0 0 20px">Hi ${name || "there"},</p>
       <p style="color:#374151;font-size:15px;line-height:1.7;margin:0 0 28px">
-        We received a request to reset the password for your Ilai Foods ${roleLabel} account.
+        We received a request to reset the password for your Fresh Market ${roleLabel} account.
         Click the button below to set a new password. This link expires in <strong>1 hour</strong>.
       </p>
       <div style="text-align:center;margin:0 0 28px">
@@ -92,7 +92,7 @@ export function resetPasswordEmail({ name, resetUrl, role = "user" }) {
       </p>
     </div>
     <div style="background:#f9fafb;border-top:1px solid #e5e7eb;padding:20px 36px;text-align:center">
-      <p style="color:#9ca3af;font-size:12px;margin:0">© 2026 Ilai Foods · This is an automated email, please do not reply.</p>
+      <p style="color:#9ca3af;font-size:12px;margin:0">© 2026 Fresh Market · This is an automated email, please do not reply.</p>
     </div>
   </div>
 </body>

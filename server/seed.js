@@ -16,7 +16,7 @@ if (!adminExists) {
   adminDb.prepare(`
     INSERT INTO admin_users (id, username, email, password_hash)
     VALUES (?,?,?,?)
-  `).run(uid(), "ilai_admin", "admin@example.com", hash);
+  `).run(uid(), "store_admin", "admin@example.com", hash);
 
   console.log("✅ Admin DB: admin account seeded. Configure credentials separately.");
 } else {

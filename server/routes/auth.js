@@ -128,7 +128,7 @@ router.post("/forgot-password", async (req, res) => {
   try {
     await sendMail({
       to: user.email,
-      subject: "Reset your Ilai Foods password",
+      subject: "Reset your Fresh Market password",
       html: resetPasswordEmail({ name: user.name, resetUrl, role: "user" }),
     });
   } catch (err) {
@@ -231,7 +231,7 @@ router.get("/admin/me", (req, res) => {
   if (!header?.startsWith("Bearer "))
     return res.status(401).json({ error: "No admin token" });
   try {
-    const secret = process.env.ADMIN_JWT_SECRET || "ilai_ADMIN_secret_CHANGE_IN_PROD";
+    const secret = process.env.ADMIN_JWT_SECRET || "store_admin_secret_CHANGE_IN_PROD";
     const decoded = jwt.verify(header.slice(7), secret);
     if (decoded.role !== "admin") return res.status(403).json({ error: "Not admin" });
     const admin = adminDb.prepare(
@@ -274,7 +274,7 @@ router.post("/admin/forgot-password", async (req, res) => {
   try {
     await sendMail({
       to: admin.email,
-      subject: "Reset your Ilai Foods Admin password",
+      subject: "Reset your Fresh Market Admin password",
       html: resetPasswordEmail({ name: admin.username, resetUrl, role: "admin" }),
     });
   } catch (err) {

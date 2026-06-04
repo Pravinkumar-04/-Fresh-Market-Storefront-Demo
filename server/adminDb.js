@@ -3,7 +3,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ADMIN_DB_PATH = path.join(__dirname, "..", "ilaifoods_admin.db");
+const ADMIN_DB_PATH = path.join(__dirname, "..", "freshmarket_admin.db");
 
 const adminDb = new Database(ADMIN_DB_PATH);
 
