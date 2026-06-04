@@ -1,39 +1,55 @@
 ﻿# Fresh Market Storefront Demo
 
-A generic storefront demo built with React + Vite for the frontend and Express + SQLite for the backend.
+A polished, full-stack storefront demo built with React, Vite, Express and SQLite.
 
-This repository includes:
+[![GitHub](https://img.shields.io/badge/GitHub-Pravinkumar--04-black?logo=github)](https://github.com/Pravinkumar-04/-Fresh-Market-Storefront-Demo) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen.svg)](https://github.com/Pravinkumar-04/-Fresh-Market-Storefront-Demo)
 
-- Product catalog with featured items, flash deals, and offers
-- Guest checkout flow and order management
-- User authentication, password reset, and review submission
-- Admin dashboard with management tools and secure access
-- Lightweight Express API with SQLite persistence
+---
 
-## Setup
+## 🚀 Overview
 
-1. Install dependencies
+A modern storefront demo with a responsive customer shopping experience, guest checkout, review system, and a secure admin management backend.
 
-   ```bash
-   npm install
-   ```
+- Built with **React + Vite** for a fast frontend
+- Backend powered by **Express + SQLite**
+- Deploy-ready for **GitHub Pages** with relative paths
+- Designed for **easy customization** and clean visuals
 
-2. Start the backend and frontend
+## ✨ Features
 
-   ```bash
-   npm run server
-   npm run dev
-   ```
+### Customer Experience
 
-3. Open the frontend at `http://localhost:5173`
+- Product browsing with catalog filtering
+- Flash deals, offers, and popular products
+- Guest checkout and order reporting
+- Review submission for customer feedback
 
-4. The API runs at `http://localhost:4000`
+### Admin & Backend
 
-## Preview
+- JWT-based user and admin authentication
+- Secure password hashing with bcrypt
+- Admin dashboard for products, orders, and deals
+- Lightweight SQLite persistence for fast local setup
 
-A placeholder screenshot is included at `public/screenshot.svg`. Replace it with your own app preview before publishing.
+## 📦 Quick Start
 
-## Notes
+```bash
+npm install
+npm run server
+npm run dev
+```
 
-- The repository has been sanitized to remove branded names and placeholders.
-- Update the GitHub title and description at publish time.
+Open the app at `http://localhost:5173`.
+
+## 🖼️ Preview
+
+![Fresh Market Screenshot](public/screenshot.svg)
+
+> Replace `public/screenshot.svg` with your own screenshot image before publishing for a polished repo preview.
+
+---
+
+## 📌 Notes
+
+- This repository is sanitized and generic for publishing.
+- Use the GitHub Pages branch `gh-pages` for live site deployment.
