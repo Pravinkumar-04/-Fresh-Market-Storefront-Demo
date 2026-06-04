@@ -41,11 +41,9 @@ npm run dev
 
 Open the app at `http://localhost:5173`.
 
-## 🖼️ Preview
+## 🖼️ Live Demo
 
-![Fresh Market Screenshot](public/screenshot.svg)
-
-> Replace `public/screenshot.svg` with your own screenshot image before publishing for a polished repo preview.
+Visit the live storefront: **[Fresh Market Storefront Demo](https://pravinkumar-04.github.io/-Fresh-Market-Storefront-Demo/)**
 
 ---
 
