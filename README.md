@@ -41,9 +41,19 @@ npm run dev
 
 Open the app at `http://localhost:5173`.
 
-## 🖼️ Live Demo
+## 🖼️ Screenshots
 
-Visit the live storefront: **[Fresh Market Storefront Demo](https://pravinkumar-04.github.io/-Fresh-Market-Storefront-Demo/)**
+### Homepage & Hero Section
+![Fresh Market Homepage](screenshots/01-homepage.png)
+
+### Flash Deals & Popular Products
+![Flash Deals Section](screenshots/02-flash-deals.png)
+
+### Customer Reviews
+![Customer Reviews](screenshots/03-reviews.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/04-shopping-cart.png)
 
 ---
 
